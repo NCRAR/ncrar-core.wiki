@@ -15,6 +15,8 @@
 
 http://opensoundcontrol.org/
 
+https://forum.rme-audio.de/viewtopic.php?id=18177 - Information about OSC for TotalMix FX OSC.
+
 # Types of experiments
 
 ## Any experiment that might make use of the Babyface
