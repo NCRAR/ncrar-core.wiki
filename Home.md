@@ -6,10 +6,14 @@
 * pyactivetwo - https://github.com/kuz/pyactivetwo/blob/master/pyactivetwo/pyactivetwo.py. @buranconsult reviewed this. This needs to be updated for Python 3 as well as integrate support for reading the AUX channels.
 * psiexperiment - https://github.com/psiexperiment/psiexperiment - Written by @bburan that allows us to quickly assemble data-processing pipelines and online visualization. Has built-in support for handling various computations (e.g., filter delays, epoch extraction from a continuous stream, continuous online filtering with appropriate filter history, etc.). This is optimized for systems with low CPU and memory (had to make this work on some legacy hardware), but it works quite well.
 
+
+
 ## Other packages of interest
 
 * biosemipy - https://github.com/igmmgi/biosemipy. Visualization of *.bdf files. Not sure we will have a strong use for this since it looks like Biosemi already provides some basic tools for reviewing and managing BDF files.
 * pybdf - https://pythonhosted.org/pybdf/intro.html
+
+http://opensoundcontrol.org/
 
 # Types of experiments
 
