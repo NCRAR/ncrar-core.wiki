@@ -3,7 +3,7 @@
 ## Main packages of interest
 
 * MNE-python - https://mne.tools. One of the best MEG/EEG analysis and visualization packages out there. Supports Biosemi BDF files.
-* pyactivetwo - https://github.com/kuz/pyactivetwo/blob/master/pyactivetwo/pyactivetwo.py
+* pyactivetwo - https://github.com/kuz/pyactivetwo/blob/master/pyactivetwo/pyactivetwo.py. @buranconsult reviewed this. This needs to be updated for Python 3 as well as integrate support for reading the AUX channels.
 * psiexperiment - https://github.com/psiexperiment/psiexperiment - Written by @bburan that allows us to quickly assemble data-processing pipelines and online visualization. Has built-in support for handling various computations (e.g., filter delays, epoch extraction from a continuous stream, continuous online filtering with appropriate filter history, etc.). This is optimized for systems with low CPU and memory (had to make this work on some legacy hardware), but it works quite well.
 
 ## Other packages of interest
@@ -22,12 +22,15 @@
 ## Output (i.e., stimulus)
 
 * Use a cos^2 gated tone pip as the stimulus marker.
+* Use C-Pod to communicate extra information that we cannot embed in a single pulse.
 
 ## Input (i.e., recording)
 
 Use ActiveTwo as the main acquisition software. ActiveTwo will serve as the main GUI for visualizing all channels, assessing signal quality, and saving the raw data for later analysis. ActiveTwo offers a TCP server that a custom-written visualization program can tap into for preparation of more sophisticated online plotting and analysis (e.g., event-related averages broken down by stimulus condition).
 
 Strongly recommend that we just leverage existing third-party package, pyactivetwo (https://github.com/kuz/pyactivetwo) for the TCP server. We can easily fork and contribute changes back.
+
+
 
 ### TCP packet details (if needed)
 
