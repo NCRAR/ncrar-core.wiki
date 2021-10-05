@@ -30,7 +30,7 @@ Use ActiveTwo as the main acquisition software. ActiveTwo will serve as the main
 
 Strongly recommend that we just leverage existing third-party package, pyactivetwo (https://github.com/kuz/pyactivetwo) for the TCP server. We can easily fork and contribute changes back.
 
-
+Also see https://osc4py3.readthedocs.io/en/latest/userdoc.html#what-is-osc4py3
 
 ### TCP packet details (if needed)
 
