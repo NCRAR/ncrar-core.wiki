@@ -28,7 +28,7 @@ https://forum.rme-audio.de/viewtopic.php?id=18177 - Information about OSC for To
 ## Output (i.e., stimulus)
 
 * Use a cos^2 gated tone pip as the stimulus marker.
-* Use C-Pod to communicate extra information that we cannot embed in a single pulse.
+* Use C-Pod to communicate extra information that we cannot embed in a single pulse. (https://cedrus.com/support/xid/commands.htm)
 
 ## Input (i.e., recording)
 
