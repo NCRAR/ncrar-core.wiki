@@ -2,7 +2,38 @@ Welcome to the NCRAR!
 
 # General install instructions
 
-Many of the programs are Python based. 
+For experiment laptops that are "non-networked", you will need to connect to the VA guest network, an OHSU network, or bring them home and connect to your home network to install the software. In theory, most of the software will work on a VA networked laptop, so you can do initial testing and development on a VA laptop if you want to minimize the hassle of not having a network connection in the booth. However, be cognizant of restrictions regarding networked computers and human subjects research.
+
+First, install Anaconda Python. I highly recommend using Anaconda Python since it comes with a package manager, `conda`, that allows us to create separate Python environments. It greatly simplifies the process of managing multiple versions of a particular program on the computer. For example, we can have a stable version of ncrar-ldv installed to a `ncrar-ldv` environment and a development version of ncrar-ldv installed to a `ncrar-ldv-dev` environment.
+
+Once you have installed Anaconda Python, open an Anaconda Prompt (a version of the standard Windows Command Prompt, but with the appropriate Anaconda Python programs included in the system path). Type the following to install Git.
+
+    conda install git
+
+Clone the repository for the software you are interested in. We'll use the `ncrar-tcd` software as an example.
+
+    cd %USERPROFILE%\Documents
+    git clone git@github.com:NCRAR/ncrar-tcd
+
+You will now have a folder, `ncrar-tcd`, under `c:\Users\<your account>\Documents`.
+
+Now, create a standalone Python environment. All third-party libraries required by the program will be installed inside this environment (and will not affect any other environments on your computer). The `-n ncrar-tcd` is the name of the environment you're creating:
+
+    conda create -n ncrar-tcd python=3
+
+Be sure the new environment is activated:
+
+    conda activate ncrar-tcd
+
+Now, CD to the folder where you cloned the `ncrar-tcd` repository. 
+
+    cd %USERPROFILE%\Documents
+
+Be sure you're in the parent folder (i.e., the folder above the one containing setup.py).
+
+    pip install -e .\ncrar-tcd
+
+This installs the source-code for the program (and should pull in dependencies from PyPI as needed). By using the `-e` flag, changes made to code under `ncrar-tcd` will automatically be reflected the next time you run the program.
 
 # Software and the Federal government
 
