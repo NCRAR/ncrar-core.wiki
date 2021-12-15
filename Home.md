@@ -17,7 +17,7 @@ Clone the repository for the software you are interested in. We'll use the `ncra
 
 You will now have a folder, `ncrar-tcd`, under `c:\Users\<your account>\Documents`.
 
-Now, create a standalone Python environment. All third-party libraries required by the program will be installed inside this environment (and will not affect any other environments on your computer). The `-n ncrar-tcd` is the name of the environment you're creating:
+Now, create a standalone Python environment. All third-party libraries required by the program will be installed inside this environment (and will not affect any other environments on your computer). The `-n ncrar-tcd` is the name of the environment you're creating. Be sure to double-check the README for the program you're installing. The command below may be slightly different:
 
     conda create -n ncrar-tcd python=3
 
