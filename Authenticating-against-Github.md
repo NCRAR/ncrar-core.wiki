@@ -1,4 +1,4 @@
-If the repository visibility has been set to private, you will need to set up authentication so that you can clone these repositories. For private repositories, you may have to specifically request access to a particular repository.
+If the repository visibility has been set to private, you will need to set up authentication so that you can clone these repositories. For private repositories, you may have to specifically request access to a particular repository. This page assumes that you have already [installed Anaconda Python](General-install-instructions) and have run `conda install git`.
 
 1. If you don't already have a [Github](https://github.com) account, please create one.
 2. Email Brad Buran and Sam Gordon with your Github username and the repositories you need access to.
