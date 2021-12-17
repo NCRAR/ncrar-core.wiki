@@ -2,13 +2,15 @@ Welcome to the NCRAR!
 
 # General install instructions
 
-For experiment laptops that are "non-networked", you will need to connect to the VA guest network, an OHSU network, or bring them home and connect to your home network to install the software. In theory, most of the software will work on a VA networked laptop, so you can do initial testing and development on a VA laptop if you want to minimize the hassle of not having a network connection in the booth. However, be cognizant of restrictions regarding networked computers and human subjects research.
+For installing on a computer that is "non-networked", you will need to connect to the VA guest network, an OHSU network, or bring the computer home and connect to your home network to install the software. In theory, most of the software will work on a VA networked laptop, so you can do initial testing and development on a VA laptop if you want to minimize the hassle of not having a network connection in the booth. However, be cognizant of restrictions regarding networked computers and human subjects research.
 
 First, install Anaconda Python. I highly recommend using Anaconda Python since it comes with a package manager, `conda`, that allows us to create separate Python environments. It greatly simplifies the process of managing multiple versions of a particular program on the computer. For example, we can have a stable version of ncrar-mypackage installed to a `ncrar-mypackage` environment and a development version of ncrar-mypackage installed to a `ncrar-mypackage-dev` environment.
 
 Once you have installed Anaconda Python, open an Anaconda Prompt (a version of the standard Windows Command Prompt, but with the appropriate Anaconda Python programs included in the system path). Type the following to install Git.
 
     conda install git
+
+At this point, you may need to [set up authentication](authentication) with [Github](https://github.com) if the repository you are installing from has been set to private.
 
 Clone the repository for the software you are interested in. We'll use the `ncrar-mypackage` software as an example.
 
@@ -37,7 +39,7 @@ This installs the source-code for the program (and should pull in dependencies f
 
 # Software and the Federal government
 
-Generally all software should be under a permissive open-source license. Unless there is a specific reason, the MIT license is a good one. For more detail regarding copyright, licensing, and open source software that's specific to the Federal government:
+Generally all software produced with Federal support should be under a permissive open-source license. Unless there is a specific reason, the MIT license is a good one. For more detail regarding copyright, licensing, and open source software that's specific to the Federal government:
 
 * [Everything a government attorney needs to know about open source software licensing](https://ben.balter.com/2014/10/08/open-source-licensing-for-government-attorneys/)
 * [Department of Defense Open Source Software FAQ](https://dodcio.defense.gov/open-source-software-faq/)
