@@ -10,7 +10,7 @@ Once you have installed Anaconda Python, open an Anaconda Prompt (a version of t
 
     conda install git
 
-At this point, you may need to [set up authentication](authentication) with [Github](https://github.com) if the repository you are installing from has been set to private.
+At this point, you may need to [set up authentication with GitHub](Authenticating-against-Github) with [Github](https://github.com) if the repository you are installing from has been set to private.
 
 Clone the repository for the software you are interested in. We'll use the `ncrar-mypackage` software as an example.
 
